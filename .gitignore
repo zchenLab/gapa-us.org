@@ -1,0 +1,6 @@
+# Personal data must never be committed to this public repo
+prospects.sql
+*.xlsx
+*.csv
+*backup*.sql
+.env

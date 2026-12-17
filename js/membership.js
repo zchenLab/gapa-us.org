@@ -7,8 +7,8 @@
 //                 only call the gapa_join, gapa_subscribe and gapa_tiers functions)
 // Never put the service_role / secret key here.
 const GAPA_DB = {
-    SUPABASE_URL: '',
-    SUPABASE_KEY: '',
+    SUPABASE_URL: 'https://cmxzqtrkqgkolzrebjmx.supabase.co',
+    SUPABASE_KEY: 'sb_publishable_7cVBGlh-PEn07BreNhCXog_tdVFlWvC',
 };
 
 (function () {

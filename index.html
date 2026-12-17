@@ -3,17 +3,21 @@
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="theme-color" content="#0e2a47" />
         <title>GAPA | [Full Association Name]</title>
         <meta name="claude:search" content="Starter website for an association, built on the Start Bootstrap Agency theme: a full-screen photo masthead with a yellow call-to-action button, mission icons, an events grid with pop-up details, a history timeline, a board grid, a join section and a contact block. Placeholder text in brackets marks what to fill in. A one-page nonprofit or professional society homepage." />
         <meta name="description" content="[One-line mission statement of the association]" />
         <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
         <!-- Font Awesome icons (free version)-->
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" />
         <!-- Google fonts-->
-        <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
-        <link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" rel="stylesheet" type="text/css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
         <!-- Theme CSS: Start Bootstrap Agency v7.0.12 (MIT), includes Bootstrap -->
         <link href="css/styles.css" rel="stylesheet" />
+        <!-- GAPA look: colors, type and cards layered over the theme -->
+        <link href="css/gapa.css" rel="stylesheet" />
         <style>
             .navbar-brand img { height: 1.75rem; }
             .masthead .masthead-heading { font-size: clamp(2.2rem, 6vw, 4.5rem); line-height: 1.1; }
@@ -51,8 +55,13 @@
             <div class="container">
                 <div class="masthead-subheading">Welcome to [Full Association Name]</div>
                 <div class="masthead-heading text-uppercase">[Your tagline here]</div>
-                <a class="btn btn-primary btn-xl text-uppercase" href="#join">Become a Member</a>
+                <p class="masthead-lead">[One or two sentences on who the association serves and why it exists.]</p>
+                <div class="masthead-actions">
+                    <a class="btn btn-primary btn-xl" href="#join">Become a Member</a>
+                    <a class="btn btn-outline-light btn-xl" href="#mission">Our Mission</a>
+                </div>
             </div>
+            <svg class="masthead-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 40c240 30 480 30 720 10s480-40 720-10v30H0z"/></svg>
         </header>
         <!-- Mission (Agency "Services")-->
         <section class="page-section" id="mission">
@@ -62,21 +71,21 @@
                     <h3 class="section-subheading text-muted">[One-sentence mission statement.]</h3>
                 </div>
                 <div class="row text-center">
-                    <div class="col-md-4">
+                    <div class="col-md-4 mb-4"><div class="pillar">
                         <span class="fa-stack fa-4x"><i class="fas fa-circle fa-stack-2x text-primary"></i><i class="fas fa-users fa-stack-1x fa-inverse"></i></span>
                         <h4 class="my-3">Connect</h4>
                         <p class="text-muted">[How the association brings members together: networking, annual meeting, regional gatherings.]</p>
-                    </div>
-                    <div class="col-md-4">
+                    </div></div>
+                    <div class="col-md-4 mb-4"><div class="pillar">
                         <span class="fa-stack fa-4x"><i class="fas fa-circle fa-stack-2x text-primary"></i><i class="fas fa-graduation-cap fa-stack-1x fa-inverse"></i></span>
                         <h4 class="my-3">Mentor</h4>
                         <p class="text-muted">[Support for early-career faculty and students: mentoring, career development, workshops.]</p>
-                    </div>
-                    <div class="col-md-4">
+                    </div></div>
+                    <div class="col-md-4 mb-4"><div class="pillar">
                         <span class="fa-stack fa-4x"><i class="fas fa-circle fa-stack-2x text-primary"></i><i class="fas fa-bullhorn fa-stack-1x fa-inverse"></i></span>
                         <h4 class="my-3">Advocate</h4>
                         <p class="text-muted">[How the association speaks up for its members and community.]</p>
-                    </div>
+                    </div></div>
                 </div>
             </div>
         </section>
@@ -253,7 +262,7 @@
                     <h3 class="section-subheading text-muted">[Who can join and what members get.]</h3>
                 </div>
                 <div class="row g-4 text-center">
-                    <div class="col-md-4"><div class="join-card">
+                    <div class="col-md-4"><div class="join-card join-card-featured">
                         <span class="fa-stack fa-2x"><i class="fas fa-circle fa-stack-2x text-primary"></i><i class="fas fa-id-card fa-stack-1x fa-inverse"></i></span>
                         <h4>Become a Member</h4>
                         <p class="text-muted">[Membership categories and dues.]</p>
@@ -287,12 +296,12 @@
                     <h3 class="section-subheading text-muted">[We'd love to hear from you.]</h3>
                 </div>
                 <div class="row justify-content-center">
-                    <div class="col-lg-6">
+                    <div class="col-lg-6"><div class="contact-card">
                         <p class="contact-line"><i class="fas fa-envelope"></i> <a href="#!">[contact email]</a></p>
                         <p class="contact-line"><i class="fas fa-location-dot"></i> [Mailing address, City, GA]</p>
                         <p class="contact-line"><i class="fab fa-linkedin-in"></i> <a href="#!">[LinkedIn page]</a></p>
                         <div class="text-center mt-4"><a class="btn btn-primary btn-xl text-uppercase" href="#!">Send Us a Message</a></div>
-                    </div>
+                    </div></div>
                 </div>
             </div>
         </section>

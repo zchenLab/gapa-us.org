@@ -1,482 +1,251 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="theme-color" content="#0e2a47" />
-        <title>GAPA | [Full Association Name]</title>
-        <meta name="claude:search" content="Starter website for an association, built on the Start Bootstrap Agency theme: a full-screen photo masthead with a yellow call-to-action button, mission icons, an events grid with pop-up details, a history timeline, a board grid, a join section and a contact block. Placeholder text in brackets marks what to fill in. A one-page nonprofit or professional society homepage." />
-        <meta name="description" content="[One-line mission statement of the association]" />
-        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
-        <!-- Font Awesome icons (free version)-->
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" />
-        <!-- Google fonts-->
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-        <!-- Theme CSS: Start Bootstrap Agency v7.0.12 (MIT), includes Bootstrap -->
-        <link href="css/styles.css" rel="stylesheet" />
-        <!-- GAPA look: colors, type and cards layered over the theme -->
-        <link href="css/gapa.css" rel="stylesheet" />
-        <style>
-            .navbar-brand img { height: 1.75rem; }
-            .masthead .masthead-heading { font-size: clamp(2.2rem, 6vw, 4.5rem); line-height: 1.1; }
-            .join-card { background: #fff; border-radius: .5rem; padding: 2rem; height: 100%; box-shadow: 0 .25rem 1rem rgba(0,0,0,.06); }
-            .join-card h4 { margin: 1rem 0 .75rem; }
-            .gapa-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
-            .form-msg.ok { color: #198754; } .form-msg.err { color: #dc3545; }
-            .contact-line { color: #fff; font-size: 1.15rem; margin-bottom: .75rem; }
-            .contact-line i { color: #ffc800; width: 1.75rem; }
-            .contact-line a { color: #fff; }
-        </style>
-    </head>
-    <body id="page-top">
-        <!-- Navigation-->
-        <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
-            <div class="container">
-                <a class="navbar-brand" href="#page-top"><img src="assets/img/logo.svg" alt="GAPA" /></a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-                    Menu <i class="fas fa-bars ms-1"></i>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarResponsive">
-                    <ul class="navbar-nav text-uppercase ms-auto py-4 py-lg-0">
-                        <li class="nav-item"><a class="nav-link" href="#mission">Mission</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#events">Events</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#history">History</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#team">Board</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#join">Join</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
-        <!-- Masthead-->
-        <header class="masthead">
-            <div class="container">
-                <div class="masthead-subheading">Welcome to [Full Association Name]</div>
-                <div class="masthead-heading text-uppercase">[Your tagline here]</div>
-                <p class="masthead-lead">[One or two sentences on who the association serves and why it exists.]</p>
-                <div class="masthead-actions">
-                    <a class="btn btn-primary btn-xl" href="#join">Become a Member</a>
-                    <a class="btn btn-outline-light btn-xl" href="#mission">Our Mission</a>
-                </div>
-            </div>
-            <svg class="masthead-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 40c240 30 480 30 720 10s480-40 720-10v30H0z"/></svg>
-        </header>
-        <!-- Mission (Agency "Services")-->
-        <section class="page-section" id="mission">
-            <div class="container">
-                <div class="text-center">
-                    <h2 class="section-heading text-uppercase">Our Mission</h2>
-                    <h3 class="section-subheading text-muted">[One-sentence mission statement.]</h3>
-                </div>
-                <div class="row text-center">
-                    <div class="col-md-4 mb-4"><div class="pillar">
-                        <span class="fa-stack fa-4x"><i class="fas fa-circle fa-stack-2x text-primary"></i><i class="fas fa-users fa-stack-1x fa-inverse"></i></span>
-                        <h4 class="my-3">Connect</h4>
-                        <p class="text-muted">[How the association brings members together: networking, annual meeting, regional gatherings.]</p>
-                    </div></div>
-                    <div class="col-md-4 mb-4"><div class="pillar">
-                        <span class="fa-stack fa-4x"><i class="fas fa-circle fa-stack-2x text-primary"></i><i class="fas fa-graduation-cap fa-stack-1x fa-inverse"></i></span>
-                        <h4 class="my-3">Mentor</h4>
-                        <p class="text-muted">[Support for early-career faculty and students: mentoring, career development, workshops.]</p>
-                    </div></div>
-                    <div class="col-md-4 mb-4"><div class="pillar">
-                        <span class="fa-stack fa-4x"><i class="fas fa-circle fa-stack-2x text-primary"></i><i class="fas fa-bullhorn fa-stack-1x fa-inverse"></i></span>
-                        <h4 class="my-3">Advocate</h4>
-                        <p class="text-muted">[How the association speaks up for its members and community.]</p>
-                    </div></div>
-                </div>
-            </div>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GAPA · [Full Association Name]</title>
+  <meta name="description" content="[One-line mission statement of the association]">
+  <meta name="theme-color" content="#181410">
+  <link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="preload" href="assets/fonts/eb-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- Look adapted from the website starter template (fonts: SIL OFL, see assets/fonts/) -->
+  <link rel="stylesheet" href="css/site.css">
+  <!-- GAPA additions: one-page sections and the membership dialog -->
+  <link rel="stylesheet" href="css/gapa.css">
+  <script defer src="js/main.js"></script>
+  <script defer src="js/membership.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="topline"><div class="topline__inner">
+    <span>[Your tagline here]</span>
+    <div class="topline__tools"><a href="#contact">Mailing list</a><a href="#contact">Contact</a></div>
+  </div></div>
+  <header class="site-header"><div class="site-header__inner">
+    <a href="#top" class="brand"><img class="brand__logo" src="assets/img/mark.svg" alt=""><span class="brand__long">GAPA <small>[Full Association Name]</small></span></a>
+    <button class="mobile-nav-toggle" aria-controls="navigation" aria-expanded="false">Menu</button>
+    <nav class="main-nav" id="navigation" aria-label="Main">
+      <a href="#top" aria-current="page">Home</a>
+      <details class="nav-group">
+        <summary>About</summary><div class="nav-dropdown">
+          <div class="nav-dropdown__item"><a href="#mission">Our mission</a></div>
+          <div class="nav-dropdown__item"><a href="#history">History</a></div>
+          <div class="nav-dropdown__item"><a href="#board">Board &amp; officers</a></div>
+        </div>
+      </details>
+      <a href="#events">Events</a>
+      <a href="#join">Get involved</a>
+      <a href="#contact">Contact</a>
+      <a class="button-link" href="#join" data-open-join>Join</a>
+    </nav>
+  </div></header>
+
+  <main id="main-content">
+    <section class="home-hero"><div class="home-hero__inner">
+      <div class="home-hero__copy">
+        <p class="eyebrow">[Full Association Name]</p>
+        <h1>[Your tagline here, in one or two lines.]</h1>
+        <p class="lede">[One or two sentences on who the association serves and why it exists.]</p>
+        <div class="hero-actions"><a class="button" href="#join" data-open-join>Become a member</a>
+        <a class="button button--secondary" href="#mission">Our mission</a></div>
+      </div>
+      <figure class="home-network">
+        <div class="globe">
+          <div class="globe__fallback" aria-hidden="true"><span></span><span></span><span></span></div>
+          <!-- Sample numbers. Replace with real counts (ISO 3-letter country codes) or remove the globe. -->
+          <canvas id="globe-canvas" width="720" height="720" tabindex="0" role="img"
+            data-counts='{"CHN":9,"IND":9,"KOR":7,"JPN":6,"VNM":5,"PHL":5,"TWN":5,"PAK":4,"BGD":3,"THA":3,"IDN":3,"MYS":2,"NPL":2,"LKA":2,"KHM":2,"LAO":1,"MMR":1,"MNG":1,"SGP":1}'
+            aria-label="Globe. Drag or use arrow keys to rotate. [Map description]"></canvas>
+          <span class="globe__tooltip" hidden></span>
+        </div>
+        <figcaption class="home-network__caption"><span class="home-network__label">[Map caption, e.g. Where our members' families come from]</span>
+          <span class="home-network__legend">Fewer<span class="home-network__scale"></span>More</span>
+        </figcaption>
+      </figure>
+      <script defer src="js/globe.js"></script>
+    </div></section>
+
+    <section class="public-section" id="mission"><div class="public-section__inner">
+      <div class="section-heading"><div><p class="eyebrow">Who we are</p><h2>Our mission</h2></div></div>
+      <p class="lede">[One-sentence mission statement.]</p>
+      <div class="pillars">
+        <article class="pillar"><p class="pillar__num">01</p><h3>Connect</h3>
+          <p>[How the association brings members together: networking, annual meeting, regional gatherings.]</p></article>
+        <article class="pillar"><p class="pillar__num">02</p><h3>Mentor</h3>
+          <p>[Support for early-career faculty and students: mentoring, career development, workshops.]</p></article>
+        <article class="pillar"><p class="pillar__num">03</p><h3>Advocate</h3>
+          <p>[How the association speaks up for its members and community.]</p></article>
+      </div>
+    </div></section>
+
+    <section class="public-section home-updates" id="events"><div class="public-section__inner">
+      <div class="section-heading"><div><p class="eyebrow">Calendar</p><h2>News and events</h2></div></div>
+      <div class="home-updates__grid">
+        <section>
+          <div class="home-updates__heading"><h3>Upcoming events</h3></div>
+          <ul class="record-list">
+            <li><div class="record-card-link record-card-link--with-image">
+              <img class="record-cover" src="assets/img/covers/tide.svg" loading="lazy" alt="">
+              <div><div class="record-meta">Annual meeting <time>[Month DD, YYYY]</time></div>
+              <h3 class="record-title">[Annual Meeting]</h3>
+              <p class="record-excerpt">[Venue, City, GA. Purpose, speakers, who should attend and how to register.]</p></div></div></li>
+            <li><div class="record-card-link record-card-link--with-image">
+              <img class="record-cover" src="assets/img/covers/grass.svg" loading="lazy" alt="">
+              <div><div class="record-meta">Workshop <time>[Month DD, YYYY]</time></div>
+              <h3 class="record-title">[Faculty Workshop]</h3>
+              <p class="record-excerpt">[Campus. Short description of the workshop.]</p></div></div></li>
+            <li><div class="record-card-link record-card-link--with-image">
+              <img class="record-cover" src="assets/img/covers/birds.svg" loading="lazy" alt="">
+              <div><div class="record-meta">Online <time>[Monthly]</time></div>
+              <h3 class="record-title">[Webinar Series]</h3>
+              <p class="record-excerpt">[Topic and how to join the online sessions.]</p></div></div></li>
+          </ul>
         </section>
-        <!-- Events (Agency "Portfolio")-->
-        <section class="page-section bg-light" id="events">
-            <div class="container">
-                <div class="text-center">
-                    <h2 class="section-heading text-uppercase">Events</h2>
-                    <h3 class="section-subheading text-muted">[Upcoming and recent events. Click one for details.]</h3>
-                </div>
-                <div class="row">
-                    <div class="col-lg-4 col-sm-6 mb-4">
-                        <div class="portfolio-item">
-                            <a class="portfolio-link" data-bs-toggle="modal" href="#eventModal1">
-                                <div class="portfolio-hover"><div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div></div>
-                                <img class="img-fluid" src="assets/img/events/1.svg" alt="Annual Meeting" />
-                            </a>
-                            <div class="portfolio-caption">
-                                <div class="portfolio-caption-heading">Annual Meeting</div>
-                                <div class="portfolio-caption-subheading text-muted">[Month YYYY] · [Venue, City, GA]</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-sm-6 mb-4">
-                        <div class="portfolio-item">
-                            <a class="portfolio-link" data-bs-toggle="modal" href="#eventModal2">
-                                <div class="portfolio-hover"><div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div></div>
-                                <img class="img-fluid" src="assets/img/events/2.svg" alt="Webinar Series" />
-                            </a>
-                            <div class="portfolio-caption">
-                                <div class="portfolio-caption-heading">Webinar Series</div>
-                                <div class="portfolio-caption-subheading text-muted">Online · [Monthly]</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-sm-6 mb-4">
-                        <div class="portfolio-item">
-                            <a class="portfolio-link" data-bs-toggle="modal" href="#eventModal3">
-                                <div class="portfolio-hover"><div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div></div>
-                                <img class="img-fluid" src="assets/img/events/3.svg" alt="Faculty Workshop" />
-                            </a>
-                            <div class="portfolio-caption">
-                                <div class="portfolio-caption-heading">Faculty Workshop</div>
-                                <div class="portfolio-caption-subheading text-muted">[Date] · [Campus]</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-sm-6 mb-4">
-                        <div class="portfolio-item">
-                            <a class="portfolio-link" data-bs-toggle="modal" href="#eventModal4">
-                                <div class="portfolio-hover"><div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div></div>
-                                <img class="img-fluid" src="assets/img/events/4.svg" alt="Mentorship Day" />
-                            </a>
-                            <div class="portfolio-caption">
-                                <div class="portfolio-caption-heading">Mentorship Day</div>
-                                <div class="portfolio-caption-subheading text-muted">[Date] · [Campus]</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-sm-6 mb-4">
-                        <div class="portfolio-item">
-                            <a class="portfolio-link" data-bs-toggle="modal" href="#eventModal5">
-                                <div class="portfolio-hover"><div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div></div>
-                                <img class="img-fluid" src="assets/img/events/5.svg" alt="Community Forum" />
-                            </a>
-                            <div class="portfolio-caption">
-                                <div class="portfolio-caption-heading">Community Forum</div>
-                                <div class="portfolio-caption-subheading text-muted">[Date] · [Venue]</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-sm-6 mb-4">
-                        <div class="portfolio-item">
-                            <a class="portfolio-link" data-bs-toggle="modal" href="#eventModal6">
-                                <div class="portfolio-hover"><div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div></div>
-                                <img class="img-fluid" src="assets/img/events/6.svg" alt="Awards Dinner" />
-                            </a>
-                            <div class="portfolio-caption">
-                                <div class="portfolio-caption-heading">Awards Dinner</div>
-                                <div class="portfolio-caption-subheading text-muted">[Date] · [Venue]</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <section>
+          <div class="home-updates__heading"><h3>News</h3></div>
+          <ul class="record-list">
+            <li><div class="record-card-link">
+              <div><div class="record-meta">News <time>[Month DD, YYYY]</time></div>
+              <h3 class="record-title">[News headline]</h3>
+              <p class="record-excerpt">[One or two sentences of news: an award, a new chapter, a call for nominations.]</p></div></div></li>
+            <li><div class="record-card-link">
+              <div><div class="record-meta">Members <time>[Month DD, YYYY]</time></div>
+              <h3 class="record-title">[Member spotlight]</h3>
+              <p class="record-excerpt">[A short note about a member's work or recognition.]</p></div></div></li>
+            <li><div class="record-card-link">
+              <div><div class="record-meta">Opportunities <time>[Month DD, YYYY]</time></div>
+              <h3 class="record-title">[Call for proposals]</h3>
+              <p class="record-excerpt">[Deadline and how to apply.]</p></div></div></li>
+          </ul>
         </section>
-        <!-- History (Agency "About" timeline)-->
-        <section class="page-section" id="history">
-            <div class="container">
-                <div class="text-center">
-                    <h2 class="section-heading text-uppercase">Our History</h2>
-                    <h3 class="section-subheading text-muted">[How the association started.]</h3>
-                </div>
-                <ul class="timeline">
-                    <li>
-                        <div class="timeline-image"><img class="rounded-circle img-fluid" src="assets/img/events/1.svg" alt="" /></div>
-                        <div class="timeline-panel">
-                            <div class="timeline-heading"><h4>[Year]</h4><h4 class="subheading">Founded</h4></div>
-                            <div class="timeline-body"><p class="text-muted">[Who founded the association, and why.]</p></div>
-                        </div>
-                    </li>
-                    <li class="timeline-inverted">
-                        <div class="timeline-image"><img class="rounded-circle img-fluid" src="assets/img/events/3.svg" alt="" /></div>
-                        <div class="timeline-panel">
-                            <div class="timeline-heading"><h4>[Year]</h4><h4 class="subheading">First annual meeting</h4></div>
-                            <div class="timeline-body"><p class="text-muted">[Milestone description.]</p></div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="timeline-image"><img class="rounded-circle img-fluid" src="assets/img/events/5.svg" alt="" /></div>
-                        <div class="timeline-panel">
-                            <div class="timeline-heading"><h4>[Year]</h4><h4 class="subheading">[Milestone]</h4></div>
-                            <div class="timeline-body"><p class="text-muted">[Milestone description.]</p></div>
-                        </div>
-                    </li>
-                    <li class="timeline-inverted">
-                        <div class="timeline-image"><h4>Be Part<br />Of Our<br />Story!</h4></div>
-                    </li>
-                </ul>
-            </div>
+      </div>
+    </div></section>
+
+    <section class="public-section" id="history"><div class="public-section__inner">
+      <div class="section-heading"><div><p class="eyebrow">Since [Year]</p><h2>Our history</h2></div></div>
+      <ol class="timeline">
+        <li><p class="timeline__year">[Year]</p><div><h3>Founded</h3><p>[Who founded the association, and why.]</p></div></li>
+        <li><p class="timeline__year">[Year]</p><div><h3>First annual meeting</h3><p>[Milestone description.]</p></div></li>
+        <li><p class="timeline__year">[Year]</p><div><h3>[Milestone]</h3><p>[Milestone description.]</p></div></li>
+      </ol>
+    </div></section>
+
+    <section class="public-section" id="board"><div class="public-section__inner">
+      <div class="section-heading"><div><p class="eyebrow">[Term, e.g. 2026–2027]</p><h2>Board &amp; officers</h2></div></div>
+      <ul class="board">
+        <li><img src="assets/img/team/person.svg" alt=""><h3>[Name]</h3><p class="eyebrow">President</p><p>[Department, University]</p></li>
+        <li><img src="assets/img/team/person.svg" alt=""><h3>[Name]</h3><p class="eyebrow">Vice President</p><p>[Department, University]</p></li>
+        <li><img src="assets/img/team/person.svg" alt=""><h3>[Name]</h3><p class="eyebrow">Secretary</p><p>[Department, University]</p></li>
+        <li><img src="assets/img/team/person.svg" alt=""><h3>[Name]</h3><p class="eyebrow">Treasurer</p><p>[Department, University]</p></li>
+      </ul>
+    </div></section>
+
+    <section class="public-section" id="join"><div class="public-section__inner">
+      <div class="section-heading"><div><p class="eyebrow">Membership</p><h2>Get involved</h2></div></div>
+      <p class="lede">[Who can join and what members get.]</p>
+      <div class="pillars">
+        <article class="pillar"><h3>Become a member</h3><p>[Membership categories and dues.]</p>
+          <a class="button" href="#join" data-open-join>Apply online</a></article>
+        <article class="pillar"><h3>Mailing list</h3><p>[Get event announcements and news.]</p>
+          <a class="button button--secondary" href="#mailing-list">Subscribe</a></article>
+        <article class="pillar"><h3>Volunteer &amp; sponsor</h3><p>[Ways to help organize events or support the association.]</p>
+          <a class="button button--secondary" href="#contact">Contact us</a></article>
+      </div>
+    </div></section>
+
+    <div class="contact-page" id="contact">
+      <header class="contact-page__masthead"><p class="eyebrow collection-kicker">[Full Association Name]</p><h1>Contact</h1></header>
+      <div class="contact-page__directory">
+        <section class="contact-page__general"><p class="contact-page__label">General inquiries</p>
+          <h2><a id="address" href="mailto:[contact email]">[contact email]</a></h2>
+          <button hidden class="copy" data-copy data-done="Copied" data-manual="Selected for copying">Copy email</button>
+          <span role="status" class="small"></span>
+          <address><span>Postal address</span>[Mailing address]<br>[City, GA ZIP]</address>
+          <p class="contact-page__label">Elsewhere</p>
+          <p><a href="#!">[LinkedIn page]</a></p>
         </section>
-        <!-- Board (Agency "Team")-->
-        <section class="page-section bg-light" id="team">
-            <div class="container">
-                <div class="text-center">
-                    <h2 class="section-heading text-uppercase">Board &amp; Officers</h2>
-                    <h3 class="section-subheading text-muted">[Term, e.g. 2026–2027]</h3>
-                </div>
-                <div class="row">
-                    <div class="col-lg-3 col-sm-6">
-                        <div class="team-member">
-                            <img class="mx-auto rounded-circle" src="assets/img/team/person.svg" alt="[Name]" />
-                            <h4>[Name]</h4>
-                            <p class="text-muted">President<br />[Department, University]</p>
-                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="LinkedIn profile"><i class="fab fa-linkedin-in"></i></a>
-                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Faculty page"><i class="fas fa-university"></i></a>
-                        </div>
-                    </div>
-                    <div class="col-lg-3 col-sm-6">
-                        <div class="team-member">
-                            <img class="mx-auto rounded-circle" src="assets/img/team/person.svg" alt="[Name]" />
-                            <h4>[Name]</h4>
-                            <p class="text-muted">Vice President<br />[Department, University]</p>
-                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="LinkedIn profile"><i class="fab fa-linkedin-in"></i></a>
-                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Faculty page"><i class="fas fa-university"></i></a>
-                        </div>
-                    </div>
-                    <div class="col-lg-3 col-sm-6">
-                        <div class="team-member">
-                            <img class="mx-auto rounded-circle" src="assets/img/team/person.svg" alt="[Name]" />
-                            <h4>[Name]</h4>
-                            <p class="text-muted">Secretary<br />[Department, University]</p>
-                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="LinkedIn profile"><i class="fab fa-linkedin-in"></i></a>
-                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Faculty page"><i class="fas fa-university"></i></a>
-                        </div>
-                    </div>
-                    <div class="col-lg-3 col-sm-6">
-                        <div class="team-member">
-                            <img class="mx-auto rounded-circle" src="assets/img/team/person.svg" alt="[Name]" />
-                            <h4>[Name]</h4>
-                            <p class="text-muted">Treasurer<br />[Department, University]</p>
-                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="LinkedIn profile"><i class="fab fa-linkedin-in"></i></a>
-                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Faculty page"><i class="fas fa-university"></i></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- Join-->
-        <section class="page-section" id="join">
-            <div class="container">
-                <div class="text-center">
-                    <h2 class="section-heading text-uppercase">Get Involved</h2>
-                    <h3 class="section-subheading text-muted">[Who can join and what members get.]</h3>
-                </div>
-                <div class="row g-4 text-center">
-                    <div class="col-md-4"><div class="join-card join-card-featured">
-                        <span class="fa-stack fa-2x"><i class="fas fa-circle fa-stack-2x text-primary"></i><i class="fas fa-id-card fa-stack-1x fa-inverse"></i></span>
-                        <h4>Become a Member</h4>
-                        <p class="text-muted">[Membership categories and dues.]</p>
-                        <button class="btn btn-primary text-uppercase" type="button" data-bs-toggle="modal" data-bs-target="#joinModal">Apply Online</button>
-                    </div></div>
-                    <div class="col-md-4"><div class="join-card">
-                        <span class="fa-stack fa-2x"><i class="fas fa-circle fa-stack-2x text-primary"></i><i class="fas fa-envelope-open-text fa-stack-1x fa-inverse"></i></span>
-                        <h4>Mailing List</h4>
-                        <p class="text-muted">[Get event announcements and news.]</p>
-                        <form id="subscribeForm" class="gapa-form" novalidate>
-                            <input class="form-control mb-2" type="email" name="email" placeholder="Your email" aria-label="Your email" required />
-                            <input class="gapa-hp" type="text" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true" />
-                            <button class="btn btn-primary text-uppercase" type="submit">Subscribe</button>
-                            <div class="form-msg small mt-2" role="status"></div>
-                        </form>
-                    </div></div>
-                    <div class="col-md-4"><div class="join-card">
-                        <span class="fa-stack fa-2x"><i class="fas fa-circle fa-stack-2x text-primary"></i><i class="fas fa-hand-holding-heart fa-stack-1x fa-inverse"></i></span>
-                        <h4>Volunteer &amp; Sponsor</h4>
-                        <p class="text-muted">[Ways to help organize events or support the association.]</p>
-                        <a class="btn btn-primary text-uppercase" href="#contact">Contact Us</a>
-                    </div></div>
-                </div>
-            </div>
-        </section>
-        <!-- Contact-->
-        <section class="page-section" id="contact">
-            <div class="container">
-                <div class="text-center">
-                    <h2 class="section-heading text-uppercase">Contact Us</h2>
-                    <h3 class="section-subheading text-muted">[We'd love to hear from you.]</h3>
-                </div>
-                <div class="row justify-content-center">
-                    <div class="col-lg-6"><div class="contact-card">
-                        <p class="contact-line"><i class="fas fa-envelope"></i> <a href="#!">[contact email]</a></p>
-                        <p class="contact-line"><i class="fas fa-location-dot"></i> [Mailing address, City, GA]</p>
-                        <p class="contact-line"><i class="fab fa-linkedin-in"></i> <a href="#!">[LinkedIn page]</a></p>
-                        <div class="text-center mt-4"><a class="btn btn-primary btn-xl text-uppercase" href="#!">Send Us a Message</a></div>
-                    </div></div>
-                </div>
-            </div>
-        </section>
-        <!-- Footer-->
-        <footer class="footer py-4">
-            <div class="container">
-                <div class="row align-items-center">
-                    <div class="col-lg-4 text-lg-start">Copyright &copy; [Full Association Name] <span id="yr">2026</span></div>
-                    <div class="col-lg-4 my-3 my-lg-0">
-                        <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                        <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                        <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="X"><i class="fab fa-x-twitter"></i></a>
-                    </div>
-                    <div class="col-lg-4 text-lg-end small text-muted">Theme: <a class="link-dark" href="https://startbootstrap.com/theme/agency">Start Bootstrap Agency</a> (MIT)</div>
-                </div>
-            </div>
-        </footer>
-        <!-- Event pop-ups-->
-        <div class="portfolio-modal modal fade" id="eventModal1" tabindex="-1" role="dialog" aria-hidden="true">
-            <div class="modal-dialog"><div class="modal-content">
-                <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close" /></div>
-                <div class="container"><div class="row justify-content-center"><div class="col-lg-8"><div class="modal-body">
-                    <h2 class="text-uppercase">Annual Meeting</h2>
-                    <p class="item-intro text-muted">[One-line summary of the event]</p>
-                    <img class="img-fluid d-block mx-auto" src="assets/img/events/1.svg" alt="Annual Meeting" />
-                    <p>[Describe the event: purpose, speakers, who should attend, and how to register.]</p>
-                    <ul class="list-inline">
-                        <li><strong>When:</strong> [Date and time]</li>
-                        <li><strong>Where:</strong> [Venue or online link]</li>
-                    </ul>
-                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button"><i class="fas fa-xmark me-1"></i> Close</button>
-                </div></div></div></div>
-            </div></div>
+        <div class="contact-page__secondary">
+          <section class="contact-page__item" id="mailing-list"><h2>Mailing list</h2>
+            <form id="subscribeForm" class="gapa-form" novalidate>
+              <label class="field"><span>Email address</span><input name="email" type="email" required maxlength="254" autocomplete="email"></label>
+              <input class="gapa-hp" type="text" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <button class="button" type="submit">Request updates</button>
+              <p class="form-msg small" role="status"></p>
+            </form></section>
+          <section class="contact-page__item"><h2>Membership</h2>
+            <p>[Membership categories and dues.]</p>
+            <a class="button" href="#join" data-open-join>Apply online</a></section>
         </div>
-        <div class="portfolio-modal modal fade" id="eventModal2" tabindex="-1" role="dialog" aria-hidden="true">
-            <div class="modal-dialog"><div class="modal-content">
-                <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close" /></div>
-                <div class="container"><div class="row justify-content-center"><div class="col-lg-8"><div class="modal-body">
-                    <h2 class="text-uppercase">Webinar Series</h2>
-                    <p class="item-intro text-muted">[One-line summary of the event]</p>
-                    <img class="img-fluid d-block mx-auto" src="assets/img/events/2.svg" alt="Webinar Series" />
-                    <p>[Describe the event: purpose, speakers, who should attend, and how to register.]</p>
-                    <ul class="list-inline">
-                        <li><strong>When:</strong> [Date and time]</li>
-                        <li><strong>Where:</strong> [Venue or online link]</li>
-                    </ul>
-                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button"><i class="fas fa-xmark me-1"></i> Close</button>
-                </div></div></div></div>
-            </div></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__identity"><a href="#top" class="brand brand--footer"><img class="brand__logo" src="assets/img/mark.svg" alt=""><span class="brand__long">GAPA <small>[Full Association Name]</small></span></a>
+        <p>[Your tagline here]</p></div>
+      <div class="site-footer__connect"><p class="eyebrow">Contact</p>
+        <a class="site-footer__contact-link" href="mailto:[contact email]">[contact email]</a>
+        <a class="site-footer__contact-link" href="#mailing-list">Mailing list →</a>
+      </div>
+    </div>
+    <div class="site-footer__bottom"><span>© <span id="yr">2026</span> [Full Association Name]</span>
+    <a href="#top">Back to top ↑</a></div>
+  </footer>
+
+  <!-- Membership application: sends to the membership database (see js/membership.js) -->
+  <dialog class="join-dialog" id="joinModal" aria-labelledby="joinModalLabel">
+    <div class="join-dialog__head">
+      <div><p class="eyebrow">GAPA</p><h2 id="joinModalLabel">Membership application</h2></div>
+      <button type="button" class="join-dialog__close" data-close aria-label="Close">×</button>
+    </div>
+    <form id="joinForm" class="gapa-form" novalidate>
+      <div class="form-grid">
+        <label class="field"><span>First name *</span><input id="jf-first" name="first_name" required maxlength="80" autocomplete="given-name"></label>
+        <label class="field"><span>Last name *</span><input id="jf-last" name="last_name" required maxlength="80" autocomplete="family-name"></label>
+        <label class="field"><span>Email *</span><input id="jf-email" name="email" type="email" required maxlength="254" autocomplete="email"></label>
+        <label class="field"><span>Phone</span><input id="jf-phone" name="phone" type="tel" maxlength="40" autocomplete="tel"></label>
+        <label class="field"><span>Institution or employer</span><input id="jf-inst" name="institution" maxlength="200" autocomplete="organization"></label>
+        <label class="field"><span>Department</span><input id="jf-dept" name="department" maxlength="200"></label>
+        <label class="field"><span>Title</span><input id="jf-title" name="title" maxlength="200" autocomplete="organization-title"></label>
+        <label class="field"><span>Career stage</span>
+          <select id="jf-stage" name="career_stage">
+            <option value="">Choose…</option>
+            <option value="graduate_student">Graduate student</option>
+            <option value="postdoc">Postdoc</option>
+            <option value="lecturer">Lecturer / instructor</option>
+            <option value="assistant">Assistant professor</option>
+            <option value="associate">Associate professor</option>
+            <option value="full">Professor</option>
+            <option value="emeritus">Emeritus</option>
+            <option value="administrator">Administrator</option>
+            <option value="staff">Staff</option>
+            <option value="industry">Industry / government</option>
+            <option value="other">Other</option>
+          </select></label>
+        <label class="field"><span>Membership type</span>
+          <select id="jf-tier" name="tier">
+            <option value="FACULTY">Faculty</option>
+            <option value="STUDENT">Student / Postdoc</option>
+            <option value="EMERITUS">Emeritus</option>
+            <option value="AFFILIATE">Affiliate</option>
+            <option value="LIFETIME">Lifetime</option>
+          </select></label>
+        <label class="field"><span>Heritage (optional)</span><input id="jf-heritage" name="heritage" maxlength="100" placeholder="e.g. Chinese, Korean, Indian"></label>
+        <label class="field field--full"><span>Research or professional interests</span><input id="jf-research" name="research_area" maxlength="500"></label>
+        <label class="field field--full"><span>Anything else?</span><textarea id="jf-msg" name="message" rows="3" maxlength="2000"></textarea></label>
+        <div class="field--full checks">
+          <label><input type="checkbox" id="jf-optin" name="email_opt_in" checked> Email me announcements and news</label>
+          <label><input type="checkbox" id="jf-dir" name="directory_opt_in"> List me in the members directory</label>
         </div>
-        <div class="portfolio-modal modal fade" id="eventModal3" tabindex="-1" role="dialog" aria-hidden="true">
-            <div class="modal-dialog"><div class="modal-content">
-                <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close" /></div>
-                <div class="container"><div class="row justify-content-center"><div class="col-lg-8"><div class="modal-body">
-                    <h2 class="text-uppercase">Faculty Workshop</h2>
-                    <p class="item-intro text-muted">[One-line summary of the event]</p>
-                    <img class="img-fluid d-block mx-auto" src="assets/img/events/3.svg" alt="Faculty Workshop" />
-                    <p>[Describe the event: purpose, speakers, who should attend, and how to register.]</p>
-                    <ul class="list-inline">
-                        <li><strong>When:</strong> [Date and time]</li>
-                        <li><strong>Where:</strong> [Venue or online link]</li>
-                    </ul>
-                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button"><i class="fas fa-xmark me-1"></i> Close</button>
-                </div></div></div></div>
-            </div></div>
-        </div>
-        <div class="portfolio-modal modal fade" id="eventModal4" tabindex="-1" role="dialog" aria-hidden="true">
-            <div class="modal-dialog"><div class="modal-content">
-                <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close" /></div>
-                <div class="container"><div class="row justify-content-center"><div class="col-lg-8"><div class="modal-body">
-                    <h2 class="text-uppercase">Mentorship Day</h2>
-                    <p class="item-intro text-muted">[One-line summary of the event]</p>
-                    <img class="img-fluid d-block mx-auto" src="assets/img/events/4.svg" alt="Mentorship Day" />
-                    <p>[Describe the event: purpose, speakers, who should attend, and how to register.]</p>
-                    <ul class="list-inline">
-                        <li><strong>When:</strong> [Date and time]</li>
-                        <li><strong>Where:</strong> [Venue or online link]</li>
-                    </ul>
-                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button"><i class="fas fa-xmark me-1"></i> Close</button>
-                </div></div></div></div>
-            </div></div>
-        </div>
-        <div class="portfolio-modal modal fade" id="eventModal5" tabindex="-1" role="dialog" aria-hidden="true">
-            <div class="modal-dialog"><div class="modal-content">
-                <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close" /></div>
-                <div class="container"><div class="row justify-content-center"><div class="col-lg-8"><div class="modal-body">
-                    <h2 class="text-uppercase">Community Forum</h2>
-                    <p class="item-intro text-muted">[One-line summary of the event]</p>
-                    <img class="img-fluid d-block mx-auto" src="assets/img/events/5.svg" alt="Community Forum" />
-                    <p>[Describe the event: purpose, speakers, who should attend, and how to register.]</p>
-                    <ul class="list-inline">
-                        <li><strong>When:</strong> [Date and time]</li>
-                        <li><strong>Where:</strong> [Venue or online link]</li>
-                    </ul>
-                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button"><i class="fas fa-xmark me-1"></i> Close</button>
-                </div></div></div></div>
-            </div></div>
-        </div>
-        <div class="portfolio-modal modal fade" id="eventModal6" tabindex="-1" role="dialog" aria-hidden="true">
-            <div class="modal-dialog"><div class="modal-content">
-                <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close" /></div>
-                <div class="container"><div class="row justify-content-center"><div class="col-lg-8"><div class="modal-body">
-                    <h2 class="text-uppercase">Awards Dinner</h2>
-                    <p class="item-intro text-muted">[One-line summary of the event]</p>
-                    <img class="img-fluid d-block mx-auto" src="assets/img/events/6.svg" alt="Awards Dinner" />
-                    <p>[Describe the event: purpose, speakers, who should attend, and how to register.]</p>
-                    <ul class="list-inline">
-                        <li><strong>When:</strong> [Date and time]</li>
-                        <li><strong>Where:</strong> [Venue or online link]</li>
-                    </ul>
-                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button"><i class="fas fa-xmark me-1"></i> Close</button>
-                </div></div></div></div>
-            </div></div>
-        </div>
-        <!-- Membership application (sends to the membership database; see js/membership.js)-->
-        <div class="modal fade" id="joinModal" tabindex="-1" aria-labelledby="joinModalLabel" aria-hidden="true">
-            <div class="modal-dialog modal-lg modal-dialog-scrollable"><div class="modal-content">
-                <div class="modal-header">
-                    <h2 class="modal-title fs-4 text-uppercase" id="joinModalLabel">Membership Application</h2>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body text-start">
-                    <form id="joinForm" class="gapa-form" novalidate>
-                        <div class="row g-3">
-                            <div class="col-md-6"><label class="form-label" for="jf-first">First name *</label><input class="form-control" id="jf-first" name="first_name" required maxlength="80" autocomplete="given-name" /></div>
-                            <div class="col-md-6"><label class="form-label" for="jf-last">Last name *</label><input class="form-control" id="jf-last" name="last_name" required maxlength="80" autocomplete="family-name" /></div>
-                            <div class="col-md-6"><label class="form-label" for="jf-email">Email *</label><input class="form-control" id="jf-email" name="email" type="email" required maxlength="254" autocomplete="email" /></div>
-                            <div class="col-md-6"><label class="form-label" for="jf-phone">Phone</label><input class="form-control" id="jf-phone" name="phone" type="tel" maxlength="40" autocomplete="tel" /></div>
-                            <div class="col-md-6"><label class="form-label" for="jf-inst">Institution or employer</label><input class="form-control" id="jf-inst" name="institution" maxlength="200" autocomplete="organization" /></div>
-                            <div class="col-md-6"><label class="form-label" for="jf-dept">Department</label><input class="form-control" id="jf-dept" name="department" maxlength="200" /></div>
-                            <div class="col-md-6"><label class="form-label" for="jf-title">Title</label><input class="form-control" id="jf-title" name="title" maxlength="200" autocomplete="organization-title" /></div>
-                            <div class="col-md-6"><label class="form-label" for="jf-stage">Career stage</label>
-                                <select class="form-select" id="jf-stage" name="career_stage">
-                                    <option value="">Choose…</option>
-                                    <option value="graduate_student">Graduate student</option>
-                                    <option value="postdoc">Postdoc</option>
-                                    <option value="lecturer">Lecturer / instructor</option>
-                                    <option value="assistant">Assistant professor</option>
-                                    <option value="associate">Associate professor</option>
-                                    <option value="full">Professor</option>
-                                    <option value="emeritus">Emeritus</option>
-                                    <option value="administrator">Administrator</option>
-                                    <option value="staff">Staff</option>
-                                    <option value="industry">Industry / government</option>
-                                    <option value="other">Other</option>
-                                </select></div>
-                            <div class="col-md-6"><label class="form-label" for="jf-tier">Membership type</label>
-                                <select class="form-select" id="jf-tier" name="tier">
-                                    <option value="FACULTY">Faculty</option>
-                                    <option value="STUDENT">Student / Postdoc</option>
-                                    <option value="EMERITUS">Emeritus</option>
-                                    <option value="AFFILIATE">Affiliate</option>
-                                    <option value="LIFETIME">Lifetime</option>
-                                </select></div>
-                            <div class="col-md-6"><label class="form-label" for="jf-heritage">Heritage (optional)</label><input class="form-control" id="jf-heritage" name="heritage" maxlength="100" placeholder="e.g. Chinese, Korean, Indian" /></div>
-                            <div class="col-12"><label class="form-label" for="jf-research">Research or professional interests</label><input class="form-control" id="jf-research" name="research_area" maxlength="500" /></div>
-                            <div class="col-12"><label class="form-label" for="jf-msg">Anything else?</label><textarea class="form-control" id="jf-msg" name="message" rows="3" maxlength="2000"></textarea></div>
-                            <div class="col-12">
-                                <div class="form-check"><input class="form-check-input" type="checkbox" id="jf-optin" name="email_opt_in" checked /><label class="form-check-label" for="jf-optin">Email me announcements and news</label></div>
-                                <div class="form-check"><input class="form-check-input" type="checkbox" id="jf-dir" name="directory_opt_in" /><label class="form-check-label" for="jf-dir">List me in the members directory</label></div>
-                            </div>
-                            <input class="gapa-hp" type="text" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true" />
-                            <div class="col-12 text-muted small">[Dues are collected after the board reviews your application. We use your information only to run the association.]</div>
-                            <div class="col-12"><button class="btn btn-primary btn-xl text-uppercase" type="submit">Submit Application</button></div>
-                            <div class="col-12 form-msg" role="status"></div>
-                        </div>
-                    </form>
-                </div>
-            </div></div>
-        </div>
-        <!-- Bootstrap core JS-->
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-        <!-- Core theme JS-->
-        <script src="js/scripts.js"></script>
-        <script src="js/membership.js"></script>
-        <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
-    </body>
+        <input class="gapa-hp" type="text" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="field--full small muted">[Dues are collected after the board reviews your application. We use your information only to run the association.]</p>
+        <div class="field--full"><button class="button" type="submit">Submit application</button></div>
+        <p class="field--full form-msg" role="status"></p>
+      </div>
+    </form>
+  </dialog>
+</body>
 </html>
